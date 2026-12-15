@@ -17,7 +17,11 @@ function Navbar() {
 
   return (
     <nav className="navbar">
-      <Link className="brand" to="/">TechMart</Link>
+      
+<div className="brand">
+  <span className="brand-logo">🛍️</span>
+  <span>TechMart</span>
+</div>
 
       <div className="nav-links">
         <Link to="/">Products</Link>

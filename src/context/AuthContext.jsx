@@ -15,7 +15,7 @@ export function AuthProvider({ children }) {
     ) {
       const loggedInUser = {
         email,
-        name: "Lab 12 Student",
+        name: "Muhammad Anus",
         token: "mock-token-lab12",
       };
 
